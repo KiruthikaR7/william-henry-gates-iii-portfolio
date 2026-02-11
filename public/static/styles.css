@@ -8,6 +8,22 @@
 
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Ensure images load properly */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Hero image specific styling */
+#home img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    backface-visibility: hidden;
+    transform: translateZ(0);
 }
 
 /* Custom Scrollbar */

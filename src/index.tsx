@@ -67,35 +67,43 @@ app.get('/', (c) => {
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-primary via-blue-800 to-secondary overflow-hidden">
+    <section id="home" class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-primary via-blue-800 to-secondary overflow-hidden pt-20">
         <div class="absolute inset-0 bg-black opacity-20"></div>
         <div class="hero-particles"></div>
         
-        <div class="relative z-10 max-w-7xl mx-auto px-6 text-center text-white">
-            <div class="mb-8 animate-fadeIn">
-                <div class="w-48 h-48 mx-auto mb-6 rounded-full border-4 border-white shadow-2xl overflow-hidden bg-white">
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-16 text-center text-white">
+            <div class="mb-10 animate-fadeIn">
+                <div class="w-56 h-56 md:w-64 md:h-64 mx-auto mb-8 rounded-full border-8 border-white shadow-2xl overflow-hidden bg-gray-100 p-2">
                     <img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Bill_Gates_2017_%28cropped%29.jpg" 
                          alt="Bill Gates" 
-                         class="w-full h-full object-cover">
+                         class="w-full h-full object-cover object-top rounded-full"
+                         loading="eager"
+                         crossorigin="anonymous">
                 </div>
             </div>
             
-            <h1 class="text-5xl md:text-7xl font-bold mb-4 animate-slideUp">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 animate-slideUp">
                 William Henry Gates III
             </h1>
             
-            <div class="text-xl md:text-2xl mb-8 text-blue-200 animate-slideUp" style="animation-delay: 0.2s">
-                <span class="inline-block mx-2"><i class="fas fa-laptop-code mr-2"></i>Technologist</span>
-                <span class="inline-block mx-2"><i class="fas fa-heart mr-2"></i>Philanthropist</span>
-                <span class="inline-block mx-2"><i class="fas fa-book mr-2"></i>Author</span>
+            <div class="text-lg md:text-xl lg:text-2xl mb-8 text-blue-200 animate-slideUp flex flex-wrap justify-center gap-4" style="animation-delay: 0.2s">
+                <span class="inline-flex items-center px-4 py-2 bg-white bg-opacity-10 rounded-full">
+                    <i class="fas fa-laptop-code mr-2"></i>Technologist
+                </span>
+                <span class="inline-flex items-center px-4 py-2 bg-white bg-opacity-10 rounded-full">
+                    <i class="fas fa-heart mr-2"></i>Philanthropist
+                </span>
+                <span class="inline-flex items-center px-4 py-2 bg-white bg-opacity-10 rounded-full">
+                    <i class="fas fa-book mr-2"></i>Author
+                </span>
             </div>
             
-            <p class="text-lg md:text-xl max-w-3xl mx-auto mb-10 leading-relaxed animate-slideUp" style="animation-delay: 0.4s">
+            <p class="text-base md:text-lg lg:text-xl max-w-4xl mx-auto mb-10 leading-relaxed animate-slideUp px-4" style="animation-delay: 0.4s">
                 Co-founder of Microsoft Corporation and Co-chair of the Bill & Melinda Gates Foundation, 
                 dedicated to improving global health, education, and fighting climate change.
             </p>
             
-            <div class="flex justify-center space-x-4 animate-slideUp" style="animation-delay: 0.6s">
+            <div class="flex flex-col sm:flex-row justify-center gap-4 animate-slideUp" style="animation-delay: 0.6s">
                 <a href="#contact" class="btn-primary">
                     Get In Touch
                 </a>
@@ -104,24 +112,24 @@ app.get('/', (c) => {
                 </a>
             </div>
             
-            <div class="mt-16 flex justify-center space-x-6 animate-slideUp" style="animation-delay: 0.8s">
-                <a href="https://twitter.com/BillGates" target="_blank" class="social-icon">
+            <div class="mt-12 flex justify-center space-x-6 animate-slideUp" style="animation-delay: 0.8s">
+                <a href="https://twitter.com/BillGates" target="_blank" class="social-icon" rel="noopener noreferrer">
                     <i class="fab fa-twitter"></i>
                 </a>
-                <a href="https://www.linkedin.com/in/williamhgates/" target="_blank" class="social-icon">
+                <a href="https://www.linkedin.com/in/williamhgates/" target="_blank" class="social-icon" rel="noopener noreferrer">
                     <i class="fab fa-linkedin"></i>
                 </a>
-                <a href="https://www.gatesnotes.com/" target="_blank" class="social-icon">
+                <a href="https://www.gatesnotes.com/" target="_blank" class="social-icon" rel="noopener noreferrer">
                     <i class="fas fa-blog"></i>
                 </a>
-                <a href="https://github.com/billgates" target="_blank" class="social-icon">
+                <a href="https://github.com/billgates" target="_blank" class="social-icon" rel="noopener noreferrer">
                     <i class="fab fa-github"></i>
                 </a>
             </div>
         </div>
         
         <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
-            <a href="#about" class="text-white text-4xl">
+            <a href="#about" class="text-white text-4xl hover:text-blue-200 transition-colors">
                 <i class="fas fa-chevron-down"></i>
             </a>
         </div>
@@ -133,41 +141,103 @@ app.get('/', (c) => {
             <div class="text-center mb-16">
                 <h2 class="section-title">About Me</h2>
                 <div class="section-divider"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Learn more about my journey from founding Microsoft to leading global philanthropic efforts
+                </p>
             </div>
             
-            <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="grid lg:grid-cols-2 gap-12 items-start mb-16">
                 <div class="space-y-6 fade-in">
-                    <p class="text-lg leading-relaxed text-gray-700">
-                        Born on October 28, 1955, in Seattle, Washington, I developed a passion for computer programming at an early age. 
-                        This passion led me to co-found Microsoft in 1975 with Paul Allen, transforming the personal computing landscape.
-                    </p>
-                    <p class="text-lg leading-relaxed text-gray-700">
-                        After stepping down from day-to-day operations at Microsoft, I devoted my energy to the Bill & Melinda Gates Foundation, 
-                        focusing on global health initiatives, education reform, and climate change solutions.
-                    </p>
-                    <p class="text-lg leading-relaxed text-gray-700">
-                        Through strategic philanthropy and innovation, I work to ensure that advances in health and technology 
-                        benefit people around the world, especially those in developing countries.
-                    </p>
+                    <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-8 rounded-2xl border-l-4 border-secondary">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-user-circle text-secondary mr-3"></i>
+                            My Story
+                        </h3>
+                        <p class="text-lg leading-relaxed text-gray-700 mb-4">
+                            Born on October 28, 1955, in Seattle, Washington, I developed a passion for computer programming at an early age. 
+                            This passion led me to co-found Microsoft in 1975 with Paul Allen, transforming the personal computing landscape.
+                        </p>
+                        <p class="text-lg leading-relaxed text-gray-700">
+                            After stepping down from day-to-day operations at Microsoft, I devoted my energy to the Bill & Melinda Gates Foundation, 
+                            focusing on global health initiatives, education reform, and climate change solutions.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-green-50 to-emerald-100 p-8 rounded-2xl border-l-4 border-green-500">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-globe text-green-600 mr-3"></i>
+                            My Mission
+                        </h3>
+                        <p class="text-lg leading-relaxed text-gray-700">
+                            Through strategic philanthropy and innovation, I work to ensure that advances in health and technology 
+                            benefit people around the world, especially those in developing countries. My focus areas include eradicating 
+                            diseases, improving education, and combating climate change.
+                        </p>
+                    </div>
                 </div>
                 
                 <div class="grid grid-cols-2 gap-6 fade-in">
                     <div class="stat-card">
-                        <div class="text-4xl font-bold text-secondary mb-2">1975</div>
-                        <div class="text-gray-600">Microsoft Founded</div>
+                        <div class="text-5xl font-bold text-secondary mb-3">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="text-4xl font-bold text-primary mb-2">1975</div>
+                        <div class="text-gray-600 font-medium">Microsoft Founded</div>
                     </div>
                     <div class="stat-card">
-                        <div class="text-4xl font-bold text-secondary mb-2">$50B+</div>
-                        <div class="text-gray-600">Donated to Charity</div>
+                        <div class="text-5xl font-bold text-green-500 mb-3">
+                            <i class="fas fa-hand-holding-usd"></i>
+                        </div>
+                        <div class="text-4xl font-bold text-primary mb-2">$50B+</div>
+                        <div class="text-gray-600 font-medium">Donated to Charity</div>
                     </div>
                     <div class="stat-card">
-                        <div class="text-4xl font-bold text-secondary mb-2">178+</div>
-                        <div class="text-gray-600">Countries Impacted</div>
+                        <div class="text-5xl font-bold text-purple-500 mb-3">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <div class="text-4xl font-bold text-primary mb-2">178+</div>
+                        <div class="text-gray-600 font-medium">Countries Impacted</div>
                     </div>
                     <div class="stat-card">
-                        <div class="text-4xl font-bold text-secondary mb-2">5</div>
-                        <div class="text-gray-600">Published Books</div>
+                        <div class="text-5xl font-bold text-orange-500 mb-3">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div class="text-4xl font-bold text-primary mb-2">5</div>
+                        <div class="text-gray-600 font-medium">Published Books</div>
                     </div>
+                </div>
+            </div>
+            
+            <!-- Additional Info Cards -->
+            <div class="grid md:grid-cols-3 gap-8 fade-in">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-2 border-blue-100 hover:border-secondary transition-all hover:shadow-xl">
+                    <div class="text-4xl text-secondary mb-4">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-2">Recognition</h4>
+                    <p class="text-gray-600">
+                        Presidential Medal of Freedom, Knight Commander of the Order of the British Empire, and numerous honorary degrees
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border-2 border-blue-100 hover:border-secondary transition-all hover:shadow-xl">
+                    <div class="text-4xl text-secondary mb-4">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-2">Innovation</h4>
+                    <p class="text-gray-600">
+                        Led Microsoft's evolution from software startup to global technology giant, shaping the digital revolution
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border-2 border-blue-100 hover:border-secondary transition-all hover:shadow-xl">
+                    <div class="text-4xl text-secondary mb-4">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-2">Impact</h4>
+                    <p class="text-gray-600">
+                        Foundation work has saved millions of lives through vaccine programs, disease prevention, and healthcare access
+                    </p>
                 </div>
             </div>
         </div>

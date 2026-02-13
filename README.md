@@ -34,6 +34,7 @@ This portfolio website presents Bill Gates' remarkable journey from founding Mic
 
 ## 🔗 URLs
 
+- **GitHub Repository**: https://github.com/KiruthikaR7/william-henry-gates-iii-portfolio
 - **Live Development URL**: https://3000-isz00vgnyof8z0o6bvg1c-b9b802c4.sandbox.novita.ai
 - **Production Deployment**: Ready for Cloudflare Pages deployment
 
